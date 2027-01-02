@@ -87,6 +87,7 @@ if DATABASE_URL:
             ssl_require=True,
         )
     }
+
 else:
     DATABASES = {
         "default": {
